@@ -33,7 +33,7 @@ NIVA 官方资产仅以下几项，**其他均为假冒**：
 - 域名：`airbus.shiomisha.top` / `cf.shiomisha.top` / `panel.shiomisha.top`
 - 频道：[t.me/shioloom](https://t.me/shioloom)
 - 客服：[@shio_xiaoxi_bot](https://t.me/shio_xiaoxi_bot)
-- 销售：[@niva_sales_bot](https://t.me/niva_sales_bot)
+- 销售：[@NIVA_Network_bot](https://t.me/NIVA_Network_bot)
 - 业务联系人：[@xiYue_x](https://t.me/xiYue_x)
 
 **官方永远不会**：主动加你为好友、要求你提供密码、私下要求转账。
